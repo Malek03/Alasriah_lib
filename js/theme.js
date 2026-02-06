@@ -9,10 +9,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const navContent = document.querySelector('.nav-content');
     const mobileBtn = document.querySelector('.mobile-menu-btn');
     
-    // Insert before nav-links for better positioning on mobile
-    const navLinks = document.querySelector('.nav-links');
-    if (navContent && navLinks) {
-        navContent.insertBefore(themeBtn, navLinks);
+    // Insert at the end of nav-content to be on the far left (in RTL)
+    if (navContent) {
+        navContent.appendChild(themeBtn);
     }
 
     // Check saved preference
