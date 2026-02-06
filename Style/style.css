@@ -651,6 +651,35 @@ body {
     transition: background 0.3s, color 0.3s;
 }
 
+/* Video Playlist Item */
+.video-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.video-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(-5px);
+}
+
+.video-item i {
+    color: var(--accent-color);
+}
+
+.player-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
 .book-download:hover {
     background: var(--accent-color);
     color: var(--primary-color);

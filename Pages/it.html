@@ -60,7 +60,7 @@
                     </div>
                 </div>
 
-                <div class="card-3d" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-3d" onclick="toggleCourses('it')" data-aos="fade-up" data-aos-delay="200">
                     <div class="card-inner">
                         <div class="card-front">
                             <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-video"></i></div>
@@ -73,7 +73,7 @@
                     </div>
                 </div>
 
-                <div class="card-3d" data-aos="fade-up" data-aos-delay="300">
+                <div class="card-3d" onclick="toggleSection('schedules-list')" data-aos="fade-up" data-aos-delay="300">
                     <div class="card-inner">
                         <div class="card-front">
                             <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-calendar-alt"></i></div>
@@ -97,6 +97,34 @@
                             <h3>فريق التدريس</h3>
                             <button class="btn-sm btn-light">عرض</button>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Courses Panel (Hidden by default) -->
+            <div id="courses-list" class="books-panel hidden">
+                <div class="panel-header">
+                    <h3><i class="fas fa-video"></i> الكورسات المتاحة</h3>
+                    <button class="close-btn" onclick="toggleCourses('it')"><i class="fas fa-times"></i></button>
+                </div>
+                <div id="courses-grid-container" class="books-grid">
+                    <!-- JS will populate this -->
+                </div>
+                <div id="course-video-player" class="hidden" style="padding: 20px;">
+                    <!-- JS will populate this -->
+                </div>
+            </div>
+
+            <!-- Schedules Panel (Hidden by default) -->
+            <div id="schedules-list" class="books-panel hidden">
+                <div class="panel-header">
+                    <h3><i class="fas fa-calendar-alt"></i> جداول المحاضرات</h3>
+                    <button class="close-btn" onclick="toggleSection('schedules-list')"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="books-grid">
+                     <div class="book-entry">
+                        <a href="../Schedule/جدول قسم التقنية .pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> جدول قسم التقنية</a>
+                        <a href="../Schedule/جدول قسم التقنية .pdf" download target="_blank" class="book-download" title="تحميل"><i class="fas fa-download"></i></a>
                     </div>
                 </div>
             </div>
@@ -231,19 +259,23 @@
             </div>
             <div class="footer-copy">
                 <p>جميع الحقوق محفوظة &copy; 2026 الكلية العصرية للعلوم الطبية والتقنية - إب</p>
+                <p class="designer-credit">تصميم وتطوير  م.مالك المصنف</p>
             </div>
         </div>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/courses.js"></script>
     <script>
-        AOS.init({ once: true, offset: 50 });
+        AOS.init();
         function toggleSection(id) {
-            const el = document.getElementById(id);
-            if (el.classList.contains('hidden')) {
-                el.classList.remove('hidden');
-                el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            } else { el.classList.add('hidden'); }
+            const section = document.getElementById(id);
+            if (section.classList.contains('hidden')) {
+                document.querySelectorAll('.books-panel').forEach(p => p.classList.add('hidden'));
+                section.classList.remove('hidden');
+            } else {
+                section.classList.add('hidden');
+            }
         }
     </script>
 </body>
