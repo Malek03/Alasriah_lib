@@ -22,14 +22,14 @@
     <nav class="navbar">
         <div class="container nav-content">
             <div class="nav-brand">
-                <a href="index.html" style="color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                <a href="../index.html" style="color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px;">
                     <i class="fas fa-book-reader"></i>
                     <span>المكتبة الرقمية</span>
                 </a>
             </div>
             <ul class="nav-links">
-                <li><a href="index.html">الرئيسية</a></li>
-                <li><a href="index.html#departments">التخصصات</a></li>
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="../index.html#departments">التخصصات</a></li>
             </ul>
         </div>
     </nav>
@@ -86,7 +86,8 @@
                     </div>
                 </div>
 
-                <div class="card-3d" data-aos="fade-up" data-aos-delay="400">
+                <!-- Team -->
+                <div class="card-3d" onclick="toggleSection('teachers-list')" data-aos="fade-up" data-aos-delay="400">
                     <div class="card-inner">
                         <div class="card-front">
                             <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-chalkboard-teacher"></i></div>
@@ -100,17 +101,107 @@
                 </div>
             </div>
 
+            <!-- Teachers Panel (Hidden by default) -->
+            <div id="teachers-list" class="books-panel hidden">
+                <div class="panel-header">
+                    <h3><i class="fas fa-chalkboard-teacher"></i> فريق التدريس</h3>
+                    <button class="close-btn" onclick="toggleSection('teachers-list')"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="teachers-grid">
+                    <!-- Teacher 1 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د.عبدالباسط الإدريسي</h4>
+                            <p>إستاذ مساعد حوسبة </p>
+                        </div>
+                    </div>
+                    <!-- Teacher 2 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>دإياد المخلافي</h4>
+                            <p>أستاذ مساعد ذكاء إصطناعي</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 3 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د.مختار الورافي</h4>
+                            <p>إستاذ مساعد تقنية معلومات</p>
+                        </div>
+                    </div>
+                     <!-- Teacher 4 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د. رضوان شداد</h4>
+                            <p>أستاذ مشارك أمنية معلومات</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 5 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. أمل همام</h4>
+                            <p>مدرس مساعد شبكات</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 6 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. محمد الإدريسي</h4>
+                            <p>معيد تقنية معلومات </p>
+                        </div>
+                    </div>
+                    <!-- Teacher 7 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م.مالك المصنف </h4>
+                            <p>معيد تقنية معلومات </p>
+                        </div>
+                    </div>
+                    <!-- Teacher 8 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. صادق الصلاحي </h4>
+                            <p>معيد أمن سيبراني</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 9 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. سلمى محمود</h4>
+                            <p>معيد هندسة حاسبات</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 10 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م.صالح الجبري</h4>
+                            <p>معيد تقنية معلومات </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <div id="books-list" class="books-panel hidden">
                 <div class="panel-header">
                     <h3><i class="fas fa-laptop-code"></i> كتب تقنية المعلومات</h3>
                     <button class="close-btn" onclick="toggleSection('books-list')"><i class="fas fa-times"></i></button>
                 </div>
                 <div class="books-grid">
-                    <a href="books/C++.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> C++ Programming</a>
-                    <a href="books/python.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Python Guide</a>
-                    <a href="Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/book php/PHP للمبتدئين.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> PHP for Beginners</a>
-                    <a href="Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/java script/java script1.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> JavaScript Basics</a>
-                    <a href="Books/كتاب تصميم المواقع الإلكترونية ـ موقع الفريد تكنولوجي.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Web Design Guide</a>
+                    <a href="../Books/C++.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> C++ Programming</a>
+                    <a href="../Books/python.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Python Guide</a>
+                    <a href="../Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/book php/PHP للمبتدئين.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> PHP for Beginners</a>
+                    <a href="../Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/java script/java script1.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> JavaScript Basics</a>
+                    <a href="../Books/كتاب تصميم المواقع الإلكترونية ـ موقع الفريد تكنولوجي.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Web Design Guide</a>
                 </div>
             </div>
 
@@ -120,7 +211,7 @@
     <footer class="main-footer">
         <div class="container footer-content">
             <div class="footer-logo">
-                <img src="./images/logo.png" alt="Footer Logo">
+                <img src="../images/logo.png" alt="Footer Logo">
                 <h3>الكلية العصرية</h3>
             </div>
             <div class="footer-copy">

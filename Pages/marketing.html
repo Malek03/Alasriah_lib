@@ -22,14 +22,14 @@
     <nav class="navbar">
         <div class="container nav-content">
             <div class="nav-brand">
-                <a href="index.html" style="color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                <a href="../index.html" style="color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px;">
                     <i class="fas fa-book-reader"></i>
                     <span>المكتبة الرقمية</span>
                 </a>
             </div>
             <ul class="nav-links">
-                <li><a href="index.html">الرئيسية</a></li>
-                <li><a href="index.html#departments">التخصصات</a></li>
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="../index.html#departments">التخصصات</a></li>
             </ul>
         </div>
     </nav>
@@ -86,7 +86,8 @@
                     </div>
                 </div>
 
-                <div class="card-3d" data-aos="fade-up" data-aos-delay="400">
+                <!-- Team -->
+                <div class="card-3d" onclick="toggleSection('teachers-list')" data-aos="fade-up" data-aos-delay="400">
                     <div class="card-inner">
                         <div class="card-front">
                             <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-chalkboard-teacher"></i></div>
@@ -95,6 +96,96 @@
                         <div class="card-back">
                             <h3>فريق التدريس</h3>
                             <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Teachers Panel (Hidden by default) -->
+            <div id="teachers-list" class="books-panel hidden">
+                <div class="panel-header">
+                    <h3><i class="fas fa-chalkboard-teacher"></i> فريق التدريس</h3>
+                    <button class="close-btn" onclick="toggleSection('teachers-list')"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="teachers-grid">
+                    <!-- Teacher 1 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د. وائل صبحي</h4>
+                            <p>رئيس قسم التسويق</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 2 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>أ. نسرين فادي</h4>
+                            <p>تسويق الكتروني</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 3 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. تامر زيد</h4>
+                            <p>تحليل بيانات</p>
+                        </div>
+                    </div>
+                     <!-- Teacher 4 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د. رباب حسن</h4>
+                            <p>سلوك المستهلك</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 5 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>أ. عمر الشريف</h4>
+                            <p>إدارة العلامة التجارية</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 6 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>أ. داليا محمد</h4>
+                            <p>علاقات عامة</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 7 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د. سامر جميل</h4>
+                            <p>إدارة مبيعات</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 8 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>أ. غادة وليد</h4>
+                            <p>إعلانات ممولة</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 9 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. زياد طارق</h4>
+                            <p>SEO خبير</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 10 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د. علاء الدين</h4>
+                            <p>اقتصاد رقمي</p>
                         </div>
                     </div>
                 </div>

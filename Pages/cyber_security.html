@@ -24,14 +24,14 @@
     <nav class="navbar">
         <div class="container nav-content">
             <div class="nav-brand">
-                <a href="index.html" style="color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                <a href="../index.html" style="color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px;">
                     <i class="fas fa-book-reader"></i>
                     <span>المكتبة الرقمية</span>
                 </a>
             </div>
             <ul class="nav-links">
-                <li><a href="index.html">الرئيسية</a></li>
-                <li><a href="index.html#departments">التخصصات</a></li>
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="../index.html#departments">التخصصات</a></li>
             </ul>
         </div>
     </nav>
@@ -97,7 +97,7 @@
                 </div>
 
                 <!-- Team -->
-                <div class="card-3d" data-aos="fade-up" data-aos-delay="400">
+                <div class="card-3d" onclick="toggleSection('teachers-list')" data-aos="fade-up" data-aos-delay="400">
                     <div class="card-inner">
                         <div class="card-front">
                             <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-chalkboard-teacher"></i></div>
@@ -112,6 +112,95 @@
                 </div>
 
             </div>
+                        <!-- Teachers Panel (Hidden by default) -->
+            <div id="teachers-list" class="books-panel hidden">
+                <div class="panel-header">
+                    <h3><i class="fas fa-chalkboard-teacher"></i> فريق التدريس</h3>
+                    <button class="close-btn" onclick="toggleSection('teachers-list')"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="teachers-grid">
+                    <!-- Teacher 1 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د.عبدالباسط الإدريسي</h4>
+                            <p>إستاذ مساعد حوسبة </p>
+                        </div>
+                    </div>
+                    <!-- Teacher 2 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>دإياد المخلافي</h4>
+                            <p>أستاذ مساعد ذكاء إصطناعي</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 3 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د.مختار الورافي</h4>
+                            <p>إستاذ مساعد تقنية معلومات</p>
+                        </div>
+                    </div>
+                     <!-- Teacher 4 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>د. رضوان شداد</h4>
+                            <p>أستاذ مشارك أمنية معلومات</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 5 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. أمل همام</h4>
+                            <p>مدرس مساعد شبكات</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 6 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. محمد الإدريسي</h4>
+                            <p>معيد تقنية معلومات </p>
+                        </div>
+                    </div>
+                    <!-- Teacher 7 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م.مالك المصنف </h4>
+                            <p>معيد تقنية معلومات </p>
+                        </div>
+                    </div>
+                    <!-- Teacher 8 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. صادق الصلاحي </h4>
+                            <p>معيد أمن سيبراني</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 9 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م. سلمى محمود</h4>
+                            <p>معيد هندسة حاسبات</p>
+                        </div>
+                    </div>
+                    <!-- Teacher 10 -->
+                    <div class="teacher-card">
+                        <div class="teacher-img"><img src="../images/logo.png" alt="Teacher"></div>
+                        <div class="teacher-info">
+                            <h4>م.صالح الجبري</h4>
+                            <p>معيد تقنية معلومات </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
             <!-- Books Panel (Hidden by default) -->
             <div id="books-list" class="books-panel hidden">
@@ -121,16 +210,16 @@
                 </div>
                 <!-- Copied from existing data -->
                 <div class="books-grid">
-                    <a href="Books/Noor-Book.com  أساسيات استراتيجية الأمن السيبراني القوية.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> أساسيات الأمن السيبراني</a>
-                    <a href="Books/The_Art_of_Mac_Malware_The_Guide_to_Analyzing_Malicious_Software.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Malware Analysis Guide</a>
-                    <a href="Books/Iman_Elhamd_Full_Book.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Security Basics</a>
-                    <a href="Books/CEH v11 - Module 1.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 1</a>
-                    <a href="Books/CEH v11 - Module 2.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 2</a>
-                    <a href="Books/CEH v11 - Module 3.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 3</a>
-                    <a href="Books/CEH v11 - Module 4.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 4</a>
-                    <a href="Books/CEH v11 - Module 5.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 5</a>
-                    <a href="Books/Linux Notes For Professionals.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Linux Notes</a>
-                    <a href="Books/Linux_fundamentals_4.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Linux Fundamentals</a>
+                    <a href="../Books/Noor-Book.com  أساسيات استراتيجية الأمن السيبراني القوية.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> أساسيات الأمن السيبراني</a>
+                    <a href="../Books/The_Art_of_Mac_Malware_The_Guide_to_Analyzing_Malicious_Software.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Malware Analysis Guide</a>
+                    <a href="../Books/Iman_Elhamd_Full_Book.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Security Basics</a>
+                    <a href="../Books/CEH v11 - Module 1.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 1</a>
+                    <a href="../Books/CEH v11 - Module 2.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 2</a>
+                    <a href="../Books/CEH v11 - Module 3.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 3</a>
+                    <a href="../Books/CEH v11 - Module 4.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 4</a>
+                    <a href="../Books/CEH v11 - Module 5.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 5</a>
+                    <a href="../Books/Linux Notes For Professionals.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Linux Notes</a>
+                    <a href="../Books/Linux_fundamentals_4.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Linux Fundamentals</a>
                 </div>
             </div>
 

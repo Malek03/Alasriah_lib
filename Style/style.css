@@ -678,3 +678,61 @@ body {
         text-align: center;
     }
 }
+
+/* Teachers Section Styles */
+.teachers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.teacher-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--glass-border);
+    border-radius: 15px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.teacher-card:hover {
+    background: rgba(191, 168, 40, 0.1);
+    transform: translateY(-5px);
+    border-color: var(--accent-color);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.teacher-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 2px solid var(--accent-color);
+    padding: 3px;
+    background: transparent;
+}
+
+.teacher-img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #fff;
+    /* Placeholder background */
+}
+
+.teacher-info h4 {
+    color: var(--text-light);
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.teacher-info p {
+    color: var(--accent-color);
+    font-size: 0.9rem;
+    margin: 0;
+}
