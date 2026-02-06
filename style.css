@@ -1,0 +1,316 @@
+body {
+  font-family: 'Tajawal', 'Cairo', sans-serif;
+  background: #f8f9fc;
+  margin: 0;
+  padding: 0;
+  color: #0d1a40;
+  direction: rtl;
+  transition: background 0.4s, color 0.4s;
+}
+
+/* الوضع الليلي */
+body.dark-mode {
+  background: #0b1126;
+  color: #f5f7fa;
+}
+
+body.dark-mode main {
+  background: #16213e;
+  color: #fff;
+}
+
+/* ✅ تصحيح: إزالة التدرج من الهيدر ليكون كحلي فقط */
+body.dark-mode header {
+  background: #16213e;
+}
+
+/* ====================== */
+
+/* الهيدر */
+header {
+  background: #0d1a40; /* ✅ كحلي فقط بدون دمج أصفر */
+  color: #fff;
+  padding: 20px 25px;
+  box-shadow: 0 2px 18px rgba(13, 26, 64, 0.14);
+  display: flex;
+  flex-direction: column; /* ترتيب الشعار والبحث عمودياً */
+  align-items: center;
+  gap: 20px;
+  position: relative;
+}
+
+.header-flex {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  justify-content: flex-end; /* الشعار واسم الكلية على اليمين */
+  width: 100%;
+  flex-wrap: wrap; /* دعم الشاشات الصغيرة */
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 1.5em;
+  text-align: right;
+}
+
+.college-info {
+  margin: 0;
+  font-size: 1em;
+  color: #bfa828;
+  font-weight: bold;
+  text-align: right;
+}
+
+.header-controls {
+  display: flex;
+  justify-content: center; /* يبقي البحث والوضع الليلي في الوسط */
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  max-width: 400px; /* ضبط أقصى عرض لمربع البحث */
+}
+
+.logo {
+    max-width: 200px;     /* أكبر عرض ممكن للشعار */
+    width: 40vw;         /* 20% من عرض الشاشة (يقل ويكبر حسب حجم الشاشة) */
+    min-width: 38px;     /* أصغر عرض يُسمح به */
+    height: auto;        /* الارتفاع يتناسب تلقائي مع العرض */
+    border-radius: 15px; /* حواف مستديرة (اختياري) */
+    /* box-shadow: 0 2px 12px rgba(191, 168, 40, 0.10); */
+    margin-left: 16px;
+    margin-bottom: 16px;
+    object-fit: contain; /* يجعل الشعار لا ينضغط أو يُقص تلقائيًا */
+    display: block;      /* يعاملها كمربع */
+}
+
+
+.logo:hover {
+  transform: scale(1.08);
+}
+
+#searchBox {
+  flex: 1;
+  min-width: 180px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 2px solid #bfa828;
+  outline: none;
+  font-size: 1em;
+  transition: box-shadow 0.2s;
+}
+
+#searchBox:focus {
+  box-shadow: 0 0 10px #bfa828aa;
+}
+
+#themeToggle {
+  background: #bfa828;
+  border: none;
+  color: #0d1a40;
+  font-size: 1.4em;
+  padding: 5px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+#themeToggle:hover {
+  transform: scale(1.1);
+  background: #ffe37a;
+}
+
+/* رسالة الترحيب */
+.welcome-card {
+  position: fixed;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fffbe7;
+  color: #0d1a40;
+  border-radius: 18px;
+  box-shadow: 0 4px 30px rgba(13, 26, 64, 0.18);
+  padding: 30px 35px;
+  text-align: center;
+  z-index: 999;
+  min-width: 290px;
+  max-width: 520px;
+  border: 2px solid #bfa828;
+  animation: fadeInUp 0.8s;
+  transition: opacity 0.6s, transform 0.6s;
+}
+
+.welcome-card.hide {
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -80%);
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translate(-50%, 40px); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.wave {
+  font-size: 2.2em;
+  animation: wave 1.2s infinite;
+  display: inline-block;
+}
+
+@keyframes wave {
+  0%, 100% { transform: rotate(0); }
+  10% { transform: rotate(18deg); }
+  30% { transform: rotate(-10deg); }
+  50% { transform: rotate(20deg); }
+  70% { transform: rotate(-4deg); }
+}
+
+.sparkle {
+  color: #bfa828;
+  font-size: 1.25em;
+  animation: sparkle 1.4s infinite;
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* المحتوى */
+main {
+  margin: 20px auto 80px auto;
+  max-width: 740px;
+  padding: 20px 15px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 22px rgba(13, 26, 64, 0.09);
+  text-align: right;
+}
+
+.category {
+  margin-bottom: 46px;
+}
+
+.category-title {
+  margin-bottom: 12px;
+  padding-right: 14px;
+  font-size: 1.36em;
+  font-weight: bold;
+  border-right: 7px solid #bfa828;
+  color: #0d1a40;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: color 0.3s;
+}
+
+.category-title:hover {
+  color: #bfa828;
+}
+
+/* قائمة الكتب */
+.books-list {
+  list-style: none;
+  padding: 0;
+  display: none;
+  flex-direction: column;
+  gap: 15px;
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.books-list.visible {
+  display: flex;
+  opacity: 1;
+}
+
+.book-link {
+   white-space: normal;        /* يسمح للنص بالنزول للسطر التالي */
+  word-wrap: break-word;      /* يكسر الكلمات الطويلة */
+  overflow-wrap: break-word;  /* دعم إضافي */
+
+  display: block;
+  background: #f2f3f7;
+  color: #0d1a40;
+  font-size: 1.05em;
+  padding: 14px 26px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid #dcdfe6;
+  box-shadow: 0 2px 4px rgba(13, 26, 64, 0.05);
+  transition: box-shadow 0.25s ease, transform 0.15s ease;
+}
+
+.book-link:hover {
+  box-shadow: 0 6px 14px rgba(13, 26, 64, 0.15);
+  transform: translateY(-3px);
+}
+
+/* الوضع الليلي للكتب */
+body.dark-mode .book-link {
+   white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  
+  background: #1b203a;
+  color: #f5f7fa;
+  border: 1px solid #2e3560;
+}
+
+
+
+body.dark-mode .book-link:hover {
+  box-shadow: 0 8px 18px rgba(255, 255, 255, 0.1);
+}
+
+/* الفوتر */
+footer {
+  background: #0d1a40;
+  color: #ffe37a;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 1em;
+  letter-spacing: 1px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  border-top: 2px solid #bfa828;
+}
+
+/* المتجاوبة */
+@media screen and (max-width: 600px) {
+  .header-flex {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .header-text h1 {
+    font-size: 1.2em;
+  }
+
+  .college-info {
+    font-size: 0.9em;
+  }
+
+  #searchBox {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .logo {
+    width: 80px;
+    height: 80px;
+  }
+}
+body.dark-mode,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode .college-info,
+body.dark-mode .header-text h1,
+body.dark-mode .header-text,
+body.dark-mode .category-title {
+  color: #fff;
+}
