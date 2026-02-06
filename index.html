@@ -1,218 +1,210 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <title>مكتبة الكلية العصرية</title>
-  <link rel="stylesheet" href="./style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الكلية العصرية للعلوم الطبية والتقنية - المكتبة الرقمية</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-  <div class="header-top">
-    <img src="./images/logo.png" alt="شعار الكلية العصرية" class="logo">
-    <div class="header-text">
-      <h1>مكتبة الكلية العصرية</h1>
-      <p class="college-info">العلوم الطبية والتقنية - إب</p>
-    </div>
-  </div>
 
-  <div class="header-controls">
-    <input type="text" id="searchBox" placeholder="🔍 ابحث عن كتاب..." />
-    <button id="themeToggle" title="تبديل الوضع الليلي">🌙</button>
-  </div>
-</header>
+    <!-- Stars Background Animation -->
+    <div class="stars-bg"></div>
 
+    <!-- Navigation -->
+    <nav class="navbar" data-aos="fade-down" data-aos-duration="1000">
+        <div class="container nav-content">
+            <div class="nav-brand">
+                <i class="fas fa-book-reader"></i>
+                <span>المكتبة الرقمية</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">الرئيسية</a></li>
+                <li><a href="#about">عن الكلية</a></li>
+                <li><a href="#departments">التخصصات</a></li>
+                <li><a href="#contact">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
 
-  <section class="welcome-card" id="welcomeCard">
-    <div class="welcome-text">
-      <span class="wave">👋</span>
-      <h2>مرحبًا بك عزيزي الطالب!</h2>
-      <p>
-        في مكتبة الكلية العصرية ستجد مصادر تعليمية متنوعة.<br>
-        نتمنى لك رحلة علمية ملهمة <span class="sparkle">✨</span>
-      </p>
-    </div>
-  </section>
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-visual" data-aos="zoom-in" data-aos-duration="1500">
+                <div class="logo-3d-wrapper">
+                    <img src="./images/logo.png" alt="شعار الكلية العصرية" class="floating-logo">
+                    <div class="logo-shadow"></div>
+                </div>
+            </div>
+            <div class="hero-text" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+                <h1 class="main-title">الكلية العصرية <span class="highlight">للعلوم الطبية والتقنية</span></h1>
+                <p class="hero-subtitle">انطلق نحو مستقبل رقمي واعد مع مكتبتنا المتطورة التي تضع المعرفة بين يديك</p>
+                <div class="hero-cta">
+                    <a href="#departments" class="btn btn-primary glow-effect">
+                        <i class="fas fa-layer-group"></i> تصفح التخصصات
+                    </a>
+                    <a href="#about" class="btn btn-outline">
+                        <i class="fas fa-info-circle"></i>  من نحن
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
 
-  <main>
-    <section class="category">
-      <h3 class="category-title toggle-category" data-target="cyber-list">
-        <span class="category-icon">🛡️</span> الأمن السيبراني (<span class="count" id="cyber-count"></span> كتاب)
-      </h3>
-      <ul class="books-list" id="cyber-list">
-        <li><a href="Books/Noor-Book.com  أساسيات استراتيجية الأمن السيبراني القوية.pdf" target="_blank" class="book-link">أساسيات الأمن السيبراني</a></li>
-        <li><a href="Books/Noor-Book.com  فى أمن المعلومات والشبكات بالعربى 2 .pdf" target="_blank" class="book-link">أمن المعلومات والشبكات</a></li>
-        <li><a href="Books/The_Art_of_Mac_Malware_The_Guide_to_Analyzing_Malicious_Software.pdf" target="_blank" class="book-link">The_Art_of_Mac_Malware_The_Guide_to_Analyzing_Malicious_Software</a></li>
-        <li><a href="Books/670099484-22-وثيقة-سياسات-أمن_260107_225633.pdf" target="_blank" class="book-link">670099484-22-وثيقة-سياسات-أمن_260107_225633</a></li>
-        <li><a href="Books/A Complete Guide to Burp Suite.pdf" target="_blank" class="book-link">A Complete Guide to Burp Suite</a></li>
-        <li><a href="Books/Apress_Pro_Csharp_7_With_NET_and_NET_Core_www_EBooksWorld_ir_1.pdf" target="_blank" class="book-link">Apress_Pro_Csharp_7_With_NET_and_NET_Core_www_EBooksWorld_ir_1 </a></li>
-          <li><a href="Books/Automotive_Cybersecurity_Handbook.pdf" target="_blank" class="book-link">Automotive_Cybersecurity_Handbook</a></li>
-          <li><a href="Books/Beginning app development with flutter.pdf" target="_blank" class="book-link">Beginning app development with flutter</a></li>
-          <li><a href="Books/Building_Xamarin_Forms_Mobile_Apps_Using_XAML_www_EBooksWorld_ir.pdf" target="_blank" class="book-link">Building_Xamarin_Forms_Mobile_Apps_Using_XAML_www_EBooksWorld_ir</a></li>
-          <li><a href="Books/CEH v11 - Appendix A.pdf" target="_blank" class="book-link">CEH v11 - Appendix A</a></li>
-          <li><a href="Books/CEH v11 - Appendix B.pdf" target="_blank" class="book-link">CEH v11 - Appendix B</a></li>
-          <li><a href="Books/CEH v11 - Module 1.pdf" target="_blank" class="book-link">CEH v11 - Module 1</a></li>
-          <li><a href="Books/CEH v11 - Module 2.pdf" target="_blank" class="book-link">CEH v11 - Module 2</a></li>
-          <li><a href="Books/CEH v11 - Module 3.pdf" target="_blank" class="book-link">CEH v11 - Module 3</a></li>
-          <li><a href="Books/CEH v11 - Module 4.pdf" target="_blank" class="book-link">CEH v11 - Module 4</a></li>
-          <li><a href="Books/CEH v11 - Module 5.pdf" target="_blank" class="book-link">CEH v11 - Module 5</a></li>
-          <li><a href="Books/CEH v11 - Module 6.pdf" target="_blank" class="book-link">CEH v11 - Module 6</a></li>
-          <li><a href="Books/CEH v11 - Module 7.pdf" target="_blank" class="book-link">CEH v11 - Module 7</a></li>
-          <li><a href="Books/CEH v11 - Module 8.pdf" target="_blank" class="book-link">CEH v11 - Module 8</a></li>
-          <li><a href="Books/CEH v11 - Module 9.pdf" target="_blank" class="book-link">CEH v11 - Module 9</a></li>
-          <li><a href="Books/CEH v11 - Module 10.pdf" target="_blank" class="book-link">CEH v11 - Module 10</a></li>
-          <li><a href="Books/CEH v11 - Module 11.pdf" target="_blank" class="book-link">CEH v11 - Module 11</a></li>
-          <li><a href="Books/CEH v11 - Module 12.pdf" target="_blank" class="book-link">CEH v11 - Module 12</a></li>
-          <li><a href="Books/CEH v11 - Module 13.pdf" target="_blank" class="book-link">CEH v11 - Module 13</a></li>
-          <li><a href="Books/CEH v11 - Module 14.pdf" target="_blank" class="book-link">CEH v11 - Module 14</a></li>
-          <li><a href="Books/CEH v11 - Module 15.pdf" target="_blank" class="book-link">CEH v11 - Module 15</a></li>
-          <li><a href="Books/CEH v11 - Module 16.pdf" target="_blank" class="book-link">CEH v11 - Module 16</a></li>
-          <li><a href="Books/CEH v11 - Module 17.pdf" target="_blank" class="book-link">CEH v11 - Module 17</a></li>
-          <li><a href="Books/CEH v11 - Module 18.pdf" target="_blank" class="book-link">CEH v11 - Module 18</a></li>
-          <li><a href="Books/CEH v11 - Module 19.pdf" target="_blank" class="book-link">CEH v11 - Module 19</a></li>
-          <li><a href="Books/CEH v11 - Module 20.pdf" target="_blank" class="book-link">CEH v11 - Module 20</a></li>
-          <li><a href="Books/CEH-brochure.pdf" target="_blank" class="book-link">CEH-brochure</a></li>
-          <li><a href="Books/CEHv10.pdf" target="_blank" class="book-link">CEHv10</a></li>
-          <li><a href="Books/CHFI_Computer_Hacking_Forensic_Investigator_Certification_All_in.pdf" target="_blank" class="book-link">CHFI_Computer_Hacking_Forensic_Investigator_Certification_All_in</a></li>
-          <li><a href="Books/CompTIA CSA+ Study Guide.pdf" target="_blank" class="book-link">CompTIA CSA+ Study Guide</a></li>
-          <li><a href="Books/CyberBook_Ethical_Hacker_Top100_V1.pdf" target="_blank" class="book-link">CyberBook_Ethical_Hacker_Top100_V1</a></li>
-          <li><a href="Books/Cybersecurity_FrameworK_ISO_27001_and_NIST_5 (1).pdf" target="_blank" class="book-link">Cybersecurity_FrameworK_ISO_27001_and_NIST_5 (1)</a></li>
-          <li><a href="Books/Endpoint_Detect_and_Resp.pdf" target="_blank" class="book-link">Endpoint_Detect_and_Resp</a></li>
-          <li><a href="Books/ISO_27001_Standard.pdf" target="_blank" class="book-link">ISO_27001_Standard</a></li>
-          <li><a href="Books/Linux Notes For Professionals.pdf" target="_blank" class="book-link">Linux Notes For Professionals</a></li>
-          <li><a href="Books/Linux_fundamentals_4.pdf" target="_blank" class="book-link">Linux_fundamentals_4</a></li>
-          <li><a href="Books/OT Cybersec Guide.pdf" target="_blank" class="book-link">OT Cybersec Guide</a></li>
-          <li><a href="Books/OWASP_Code_Review_Guide_v2.pdf" target="_blank" class="book-link">OWASP_Code_Review_Guide_v2</a></li>
-          <li><a href="Books/PEN-200-2023.pdf" target="_blank" class="book-link">PEN-200-2023</a></li>
-          <li><a href="Books/Pro_CSharp_10_with_NET_6_Andrew_Troelsen_Phil_Japikse_Apress_9781484278680.pdf" target="_blank" class="book-link">Pro_CSharp_10_with_NET_6_Andrew_Troelsen_Phil_Japikse_Apress_9781484278680</a></li>
-          <li><a href="Books/Sybex_CEH_v10_Certified_Ethical.pdf" target="_blank" class="book-link">Sybex_CEH_v10_Certified_Ethical</a></li>
-          <li><a href="Books/The Android Malware Handbook.pdf" target="_blank" class="book-link">The Android Malware Handbook</a></li>
-          <li><a href="Books/المسؤولية الجنائية عن الاعتداء على الصورة بواسطة تقنية المعلومات والاتصالات.pdf" target="_blank" class="book-link">المسؤولية الجنائية عن الاعتداء على الصورة بواسطة تقنية المعلومات والاتصالات</a></li>
-          <li><a href="Books/فهم_الفروقات_SaaS_و_PaaS_و_IaaS_اختيار_النموذج_المناسب_لشركتك_الناشئة.pdf" target="_blank" class="book-link">فهم_الفروقات_SaaS_و_PaaS_و_IaaS_اختيار_النموذج_المناسب_لشركتك_الناشئة</a></li>
-          <li><a href="Books/معايير_أمن_المعلومات_و_الأمن_السيبراني_260107_225540.pdf" target="_blank" class="book-link">معايير_أمن_المعلومات_و_الأمن_السيبراني_260107_225540</a></li>
-
-
-
-
-
-
-
-
-      </ul>
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="info-card glass-panel" data-aos="fade-up">
+                <div class="info-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <div class="info-content">
+                    <h2>نبذة عن الكلية</h2>
+                    <p>صرح تعليمي رائد يجمع بين الأصالة والحداثة، نسعى لتخريج كوادر مؤهلة في مجالات التكنولوجيا والعلوم الطبية، مسلحين بأحدث المعارف والمهارات الرقمية.</p>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section class="category">
-      <h3 class="category-title toggle-category" data-target="prog-list">
-        <span class="category-icon">💻</span> البرمجة (<span class="count" id="prog-count"></span> كتاب)
-      </h3>
-      <ul class="books-list" id="prog-list">
-        <li><a href="books/C++.pdf" target="_blank" class="book-link">البرمجة بلغة C++</a></li>
-        <li><a href="books/python.pdf" target="_blank" class="book-link">تعلم بايثون خطوة بخطوة</a></li>
-        <li><a href="Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/book php/PHP للمبتدئين.pdf" target="_blank" class="book-link">تعلم PHP للمبتدئين</a></li>
-        <li><a href="Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/book php/learn_php_programing.pdf" target="_blank" class="book-link">  تعلم البرمجة بلغة php</a></li>
-        <li><a href="Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/book php/mysql/تعرف على PHP & Mysql.pdf" target="_blank" class="book-link"> تعلم PHP & MYSQL</a></li>
-        <li><a href="bBooks/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/book php/mysql/تعلم ال  MYSQL  بشكل كامل ومفصل.pdf" target="_blank" class="book-link">MYSQL</a></li>
-        <li><a href="Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/java script/java script1.pdf" target="_blank" class="book-link">تعلم Javascript1</a></li>
-        <li><a href="Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/java script/java script2.pdf" target="_blank" class="book-link">تعلم Javascript2</a></li>
-        <li><a href="Books/مكتبة قسم  الحاسبات/مقدمة إلى تصميم الويب/java script/java script3.pdf" target="_blank" class="book-link">تعلم Javascript3</a></li>
-        <li><a href="Books/كتاب تصميم المواقع الإلكترونية ـ موقع الفريد تكنولوجي.pdf" target="_blank" class="book-link"> تصميم المواقع الإلكترونية</a></li>
+    <!-- Departments Section -->
+    <section id="departments" class="departments-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2>التخصصات الأكاديمية</h2>
+                <div class="section-line"></div>
+            </div>
 
-      </ul>
+            <div class="grid-cards">
+                <!-- Cyber Security -->
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img-holder">
+                                <img src="./images/CS.png" alt="أمن سيبراني">
+                                <div class="overlay-grad"></div>
+                            </div>
+                            <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                            <h3>أمن سيبراني</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>أمن سيبراني</h3>
+                            <p>حماية الأنظمة والشبكات من الهجمات الرقمية. اكتشف أحدث كتب ومراجع الأمن المعلوماتي.</p>
+                            <a href="#" class="btn-sm btn-light">عرض</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IT -->
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img-holder">
+                                <img src="./images/IT.png" alt="تقنية معلومات">
+                                <div class="overlay-grad"></div>
+                            </div>
+                            <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                            <h3>تقنية معلومات</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>تقنية معلومات</h3>
+                            <p>إدارة البنية التحتية التكنولوجية وتطوير البرمجيات الحديثة.</p>
+                            <a href="#" class="btn-sm btn-light">عرض</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Graphics -->
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img-holder">
+                                <!-- Using placeholder if specific img not found, but trying logo1.jpg as requested for fallback or a gradient if preferable -->
+                                <img src="./images/Gr.png" alt="جرافكس" style="filter: hue-rotate(45deg);">
+                                <div class="overlay-grad"></div>
+                            </div>
+                            <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+                            <h3>جرافكس</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>جرافكس</h3>
+                            <p>الإبداع البصري وتصميم الهوية الرقمية والوسائط المتعددة.</p>
+                            <a href="#" class="btn-sm btn-light">عرض</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Digital Marketing -->
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-img-holder">
+                                <img src="./images/DM.png" alt="تسويق رقمي" style="filter: hue-rotate(180deg);">
+                                <div class="overlay-grad"></div>
+                            </div>
+                            <div class="card-icon"><i class="fas fa-bullhorn"></i></div>
+                            <h3>تسويق رقمي</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>تسويق رقمي</h3>
+                            <p>استراتيجيات الوصول للجمهور وتعزيز الظهور الرقمي.</p>
+                            <a href="#" class="btn-sm btn-light">عرض</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
 
-    <section class="category">
-      <h3 class="category-title toggle-category" data-target="ai-list">
-        <span class="category-icon">🤖</span> الذكاء الاصطناعي (<span class="count" id="ai-count"></span> كتاب)
-      </h3>
-      <ul class="books-list" id="ai-list">
-        <li><a href="Books/مدخل الى علم الذكاء الاصطناعي.pdf" target="_blank" class="book-link">مدخل إلى علم الذكاء الاصطناعي</a></li>
-        <li><a href="Books/Noor-Book.com  الذكاء الاصطناعي واقعه ومستقبله 3 .pdf" target="_blank" class="book-link"> الذكاء الاصطناعي واقعه ومستقبله</a></li>
-        <li><a href="Books/مدخل إلى الذكاء الإصطناعي ـ موقع الفريد تكنولوجي.pdf" target="_blank" class="book-link">مدخل إلى الذكاء الاصطناعي</a></li>
-        <li><a href="Books/تعلم بايثون باستخدام شات جي بي تي ـ موقع الفريد تكنولوجي.pdf" target="_blank" class="book-link">تعلم بايثون باستخدام شات جي بي تي</a></li>
-        <li><a href="Books/كتاب التعلم الآلي التطوري نماذج تعلم آلي ـ موقع الفريد تكنولوجي.pdf" target="_blank" class="book-link">  التعلم الآلي التطوري نماذج تعلم آلي</a></li>
-        <li><a href="Books/future proof yourself.pdf" target="_blank" class="book-link">إثبات نفسك في المستقبل: دليل البقاء في عصر الذكاء الاصطناعي</a></li>
-        <li><a href="Books/تعلم الآلة وعلم البيانات الأساسيات والمفاهيم والخوارزميات والادوات ـ موقع الفريد تكنولوجي.pdf" target="_blank" class="book-link">تعلم الآلة وعلم البيانات الأساسيات والمفاهيم والخوارزميات والادوات</a></li>
-        <li><a href="Books/التعلم العميق من الأساسيات إلى بناء شبكة عصبية موقع الفريد تكنولوجي.pdf" target="_blank" class="book-link">التعلم العميق من الأساسيات إلى بناء شبكة عصبية</a></li>
-      
-      </ul>
-    </section>
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="./images/logo.png" alt="Footer Logo">
+                <h3>الكلية العصرية</h3>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="footer-copy">
+                <p>جميع الحقوق محفوظة &copy; 2026 الكلية العصرية للعلوم الطبية والتقنية - إب</p>
+                <p class="designer-credit">تصميم وتطوير المكتبة الرقمية</p>
+            </div>
+        </div>
+    </footer>
 
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 100
+        });
 
-    <section class="category">
-      <h3 class="category-title toggle-category" data-target="graphics-list">
-        <span class="category-icon">🎨</span> الجرافيكس (<span class="count" id="graphics-count"></span> كتاب)
-      </h3>
-      <ul class="books-list" id="graphics-list">
-        <li><a href="Books/Noor-Book.com  تعلم الكرافيك ديزاين من الصفر إلى الإحتراف.pdf" target="_blank" class="book-link">تعلم الجرافيك ديزاين من الصفر الى الاحتراف</a></li>
-        <li><a href="Books/بريف لتصميم الشعارات.pdf" target="_blank" class="book-link">بريف لتصميم الشعارات</a></li>
-        <li><a href="Books/رسومات معالم اليمن.pdf" target="_blank" class="book-link">رسومات معالم اليمن</a></li>
-        <li><a href="Books/_سيكولوجية التسعير_.pdf" target="_blank" class="book-link">سيكولوجية التسعير</a></li>
-        <li><a href="Books/متوسط أسعار التصميم .pdf" target="_blank" class="book-link">متوسط أسعار التصميم</a></li>
-        <li><a href="Books/كتاب أسرار التصميم الجرافيكي   الإصدار الأول .pdf" target="_blank" class="book-link">كتاب أسرار التصميم الجرافيكي   الإصدار الأول </a></li>
-        <li><a href="Books/التصميم الرقمي.pdf" target="_blank" class="book-link">التصميم الرقمي </a></li>
-      
-      </ul>
-    </section>
-
-    <section class="category">
-      <h3 class="category-title toggle-category" data-target="marketting-list">
-        <span class="category-icon">📈</span> التسويق الالكتروني (<span class="count" id="marketting-count"></span> كتاب)
-      </h3>
-      <ul class="books-list" id="marketting-list">
-        <li><a href="Books/تقويم-حريــف-التسويقـي-2024.pdf" target="_blank" class="book-link">تقويم حريف التسويقي</a></li>
-        <li><a href="Books/الدليل_الشامل_في_بناء_الخطة_التسويقية_مع_CHAT_GPT.pdf" target="_blank" class="book-link">الدليل الشامل في بناء الخطة التسويقية مع CHAT GPT</a></li>
-        
-      </ul>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>جميع الحقوق محفوظة &copy; 2025 | الكلية العصرية للعلوم الطبية والتقنية</p>
-  </footer>
-
-  <script>
-  // حساب عدد الكتب تلقائيًا
-  document.querySelectorAll('.category').forEach(section => {
-    const list = section.querySelector('ul');
-    const count = section.querySelector('.count');
-    count.textContent = list.querySelectorAll('li').length;
-  });
-
-  // تفعيل فتح/إغلاق التصنيف عند الضغط
-  document.querySelectorAll('.toggle-category').forEach(title => {
-    title.style.cursor = "pointer";
-    title.onclick = () => {
-      const list = document.getElementById(title.dataset.target);
-      list.classList.toggle('visible');
-      title.classList.toggle('collapsed');
-    };
-  });
-
-  // جعل كل التصنيفات مفتوحة افتراضيًا
-  document.querySelectorAll('.books-list').forEach(list => list.classList.add('visible'));
-
-  // حركة إخفاء البطاقة الترحيبية بعد 4 ثوانٍ أو عند النقر
-  const welcomeCard = document.getElementById('welcomeCard');
-  setTimeout(() => welcomeCard.classList.add('hide'), 4000);
-  welcomeCard.onclick = () => welcomeCard.classList.add('hide');
-
-  // ميزة البحث الفوري
-  const searchBox = document.getElementById('searchBox');
-  searchBox.addEventListener('input', () => {
-    const query = searchBox.value.toLowerCase();
-    document.querySelectorAll('.book-link').forEach(link => {
-      const text = link.textContent.toLowerCase();
-      link.parentElement.style.display = text.includes(query) ? 'block' : 'none';
-    });
-  });
-
-  // تبديل الوضع الليلي
-  const themeToggle = document.getElementById('themeToggle');
-  themeToggle.onclick = () => {
-    document.body.classList.toggle('dark-mode');
-    themeToggle.textContent = document.body.classList.contains('dark-mode') ? '☀️' : '🌙';
-  };
-  </script>
+        // Toggle Sections
+        function toggleSection(id) {
+            const el = document.getElementById(id);
+            if (el.classList.contains('hidden')) {
+                // hide all first
+                document.querySelectorAll('.books-panel').forEach(p => p.classList.add('hidden'));
+                el.classList.remove('hidden');
+                el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else {
+                el.classList.add('hidden');
+            }
+        }
+    </script>
 </body>
 </html>

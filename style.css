@@ -1,316 +1,555 @@
+/* 
+   Modern Digital Library Styles 
+   Theme: Navy Blue & Gold | Style: Modern, Glassmorphism, 3D
+*/
+
+:root {
+    --primary-color: #0d1a40;
+    /* Deep Navy */
+    --primary-light: #1a2b5e;
+    /* Lighter Navy */
+    --accent-color: #bfa828;
+    /* Gold */
+    --accent-glow: #f0d64d;
+    /* Bright Gold */
+    --text-light: #f8f9fc;
+    /* Off White */
+    --text-dark: #333333;
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --card-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    --font-main: 'Tajawal', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
-  font-family: 'Tajawal', 'Cairo', sans-serif;
-  background: #f8f9fc;
-  margin: 0;
-  padding: 0;
-  color: #0d1a40;
-  direction: rtl;
-  transition: background 0.4s, color 0.4s;
+    font-family: var(--font-main);
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    overflow-x: hidden;
+    line-height: 1.6;
 }
 
-/* الوضع الليلي */
-body.dark-mode {
-  background: #0b1126;
-  color: #f5f7fa;
-}
-
-body.dark-mode main {
-  background: #16213e;
-  color: #fff;
-}
-
-/* ✅ تصحيح: إزالة التدرج من الهيدر ليكون كحلي فقط */
-body.dark-mode header {
-  background: #16213e;
-}
-
-/* ====================== */
-
-/* الهيدر */
-header {
-  background: #0d1a40; /* ✅ كحلي فقط بدون دمج أصفر */
-  color: #fff;
-  padding: 20px 25px;
-  box-shadow: 0 2px 18px rgba(13, 26, 64, 0.14);
-  display: flex;
-  flex-direction: column; /* ترتيب الشعار والبحث عمودياً */
-  align-items: center;
-  gap: 20px;
-  position: relative;
-}
-
-.header-flex {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  justify-content: flex-end; /* الشعار واسم الكلية على اليمين */
-  width: 100%;
-  flex-wrap: wrap; /* دعم الشاشات الصغيرة */
-}
-
-.header-text h1 {
-  margin: 0;
-  font-size: 1.5em;
-  text-align: right;
-}
-
-.college-info {
-  margin: 0;
-  font-size: 1em;
-  color: #bfa828;
-  font-weight: bold;
-  text-align: right;
-}
-
-.header-controls {
-  display: flex;
-  justify-content: center; /* يبقي البحث والوضع الليلي في الوسط */
-  gap: 12px;
-  align-items: center;
-  width: 100%;
-  max-width: 400px; /* ضبط أقصى عرض لمربع البحث */
-}
-
-.logo {
-    max-width: 200px;     /* أكبر عرض ممكن للشعار */
-    width: 40vw;         /* 20% من عرض الشاشة (يقل ويكبر حسب حجم الشاشة) */
-    min-width: 38px;     /* أصغر عرض يُسمح به */
-    height: auto;        /* الارتفاع يتناسب تلقائي مع العرض */
-    border-radius: 15px; /* حواف مستديرة (اختياري) */
-    /* box-shadow: 0 2px 12px rgba(191, 168, 40, 0.10); */
-    margin-left: 16px;
-    margin-bottom: 16px;
-    object-fit: contain; /* يجعل الشعار لا ينضغط أو يُقص تلقائيًا */
-    display: block;      /* يعاملها كمربع */
-}
-
-
-.logo:hover {
-  transform: scale(1.08);
-}
-
-#searchBox {
-  flex: 1;
-  min-width: 180px;
-  padding: 8px 14px;
-  border-radius: 8px;
-  border: 2px solid #bfa828;
-  outline: none;
-  font-size: 1em;
-  transition: box-shadow 0.2s;
-}
-
-#searchBox:focus {
-  box-shadow: 0 0 10px #bfa828aa;
-}
-
-#themeToggle {
-  background: #bfa828;
-  border: none;
-  color: #0d1a40;
-  font-size: 1.4em;
-  padding: 5px 12px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: transform 0.2s, background 0.2s;
-}
-
-#themeToggle:hover {
-  transform: scale(1.1);
-  background: #ffe37a;
-}
-
-/* رسالة الترحيب */
-.welcome-card {
-  position: fixed;
-  top: 55%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  background: #fffbe7;
-  color: #0d1a40;
-  border-radius: 18px;
-  box-shadow: 0 4px 30px rgba(13, 26, 64, 0.18);
-  padding: 30px 35px;
-  text-align: center;
-  z-index: 999;
-  min-width: 290px;
-  max-width: 520px;
-  border: 2px solid #bfa828;
-  animation: fadeInUp 0.8s;
-  transition: opacity 0.6s, transform 0.6s;
-}
-
-.welcome-card.hide {
-  opacity: 0;
-  pointer-events: none;
-  transform: translate(-50%, -80%);
-}
-
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translate(-50%, 40px); }
-  to { opacity: 1; transform: translate(-50%, -50%); }
-}
-
-.wave {
-  font-size: 2.2em;
-  animation: wave 1.2s infinite;
-  display: inline-block;
-}
-
-@keyframes wave {
-  0%, 100% { transform: rotate(0); }
-  10% { transform: rotate(18deg); }
-  30% { transform: rotate(-10deg); }
-  50% { transform: rotate(20deg); }
-  70% { transform: rotate(-4deg); }
-}
-
-.sparkle {
-  color: #bfa828;
-  font-size: 1.25em;
-  animation: sparkle 1.4s infinite;
-}
-
-@keyframes sparkle {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.5; }
-}
-
-/* المحتوى */
-main {
-  margin: 20px auto 80px auto;
-  max-width: 740px;
-  padding: 20px 15px;
-  background: #fff;
-  border-radius: 18px;
-  box-shadow: 0 4px 22px rgba(13, 26, 64, 0.09);
-  text-align: right;
-}
-
-.category {
-  margin-bottom: 46px;
-}
-
-.category-title {
-  margin-bottom: 12px;
-  padding-right: 14px;
-  font-size: 1.36em;
-  font-weight: bold;
-  border-right: 7px solid #bfa828;
-  color: #0d1a40;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  transition: color 0.3s;
-}
-
-.category-title:hover {
-  color: #bfa828;
-}
-
-/* قائمة الكتب */
-.books-list {
-  list-style: none;
-  padding: 0;
-  display: none;
-  flex-direction: column;
-  gap: 15px;
-  opacity: 0;
-  transition: all 0.4s ease;
-}
-
-.books-list.visible {
-  display: flex;
-  opacity: 1;
-}
-
-.book-link {
-   white-space: normal;        /* يسمح للنص بالنزول للسطر التالي */
-  word-wrap: break-word;      /* يكسر الكلمات الطويلة */
-  overflow-wrap: break-word;  /* دعم إضافي */
-
-  display: block;
-  background: #f2f3f7;
-  color: #0d1a40;
-  font-size: 1.05em;
-  padding: 14px 26px;
-  border-radius: 14px;
-  text-decoration: none;
-  font-weight: 600;
-  border: 1px solid #dcdfe6;
-  box-shadow: 0 2px 4px rgba(13, 26, 64, 0.05);
-  transition: box-shadow 0.25s ease, transform 0.15s ease;
-}
-
-.book-link:hover {
-  box-shadow: 0 6px 14px rgba(13, 26, 64, 0.15);
-  transform: translateY(-3px);
-}
-
-/* الوضع الليلي للكتب */
-body.dark-mode .book-link {
-   white-space: normal;
-  word-wrap: break-word;
-  overflow-wrap: break-word;
-  
-  background: #1b203a;
-  color: #f5f7fa;
-  border: 1px solid #2e3560;
-}
-
-
-
-body.dark-mode .book-link:hover {
-  box-shadow: 0 8px 18px rgba(255, 255, 255, 0.1);
-}
-
-/* الفوتر */
-footer {
-  background: #0d1a40;
-  color: #ffe37a;
-  padding: 12px 0;
-  text-align: center;
-  font-size: 1em;
-  letter-spacing: 1px;
-  position: fixed;
-  width: 100%;
-  bottom: 0;
-  border-top: 2px solid #bfa828;
-}
-
-/* المتجاوبة */
-@media screen and (max-width: 600px) {
-  .header-flex {
-    justify-content: center;
-    text-align: center;
-  }
-
-  .header-text h1 {
-    font-size: 1.2em;
-  }
-
-  .college-info {
-    font-size: 0.9em;
-  }
-
-  #searchBox {
+/* Background Animation */
+.stars-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
-    max-width: 100%;
-  }
+    height: 100%;
+    background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);
+    z-index: -1;
+}
 
-  .logo {
+/* Utility Classes */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--accent-color), #d4bb38);
+    color: var(--primary-color);
+    border: none;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(191, 168, 40, 0.4);
+}
+
+.btn-outline {
+    border: 2px solid var(--text-light);
+    color: var(--text-light);
+    margin-right: 15px;
+}
+
+.btn-outline:hover {
+    background: var(--text-light);
+    color: var(--primary-color);
+}
+
+.glow-effect {
+    position: relative;
+    overflow: hidden;
+}
+
+.glow-effect::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, transparent 60%);
+    opacity: 0;
+    transform: scale(0.5);
+    transition: opacity 0.5s, transform 0.5s;
+}
+
+.glow-effect:hover::after {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 20px 0;
+    background: rgba(13, 26, 64, 0.85);
+    /* backdrop fallback */
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--accent-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 500;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 0;
+    height: 2px;
+    background: var(--accent-color);
+    transition: width 0.3s;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    width: 100%;
+    left: 0;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url('./images/College.jpg') center/cover no-repeat fixed;
+    /* Parallax */
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(13, 26, 64, 0.95) 0%, rgba(13, 26, 64, 0.7) 100%);
+    z-index: 1;
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.hero-text {
+    text-align: right;
+}
+
+.main-title {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 900;
+}
+
+.highlight {
+    color: var(--accent-color);
+    display: block;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: #e0e0e0;
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+
+/* 3D Logo Animation */
+.logo-3d-wrapper {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+}
+
+.floating-logo {
+    width: 80%;
+    max-width: 300px;
+    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.5));
+    animation: float 6s ease-in-out infinite;
+    transform-style: preserve-3d;
+}
+
+.logo-shadow {
+    position: absolute;
+    bottom: 40px;
+    width: 150px;
+    height: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    filter: blur(10px);
+    animation: shadowScale 6s ease-in-out infinite;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0) rotateY(0deg);
+    }
+
+    50% {
+        transform: translateY(-30px) rotateY(10deg);
+    }
+}
+
+@keyframes shadowScale {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.3;
+    }
+
+    50% {
+        transform: scale(0.8);
+        opacity: 0.1;
+    }
+}
+
+/* About Section */
+.about-section {
+    padding: 80px 0;
+    position: relative;
+}
+
+.info-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 20px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.info-icon {
+    font-size: 3rem;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+}
+
+/* Departments & Cards */
+.departments-section {
+    padding: 80px 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    color: var(--accent-color);
+}
+
+.section-line {
+    width: 80px;
+    height: 4px;
+    background: var(--text-light);
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Flip 3D Card */
+.card-3d {
+    background-color: transparent;
+    height: 400px;
+    perspective: 1000px;
+    /* Enable 3D space */
+}
+
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.card-3d:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    /* Hide back when facing away */
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Front Side */
+.card-front {
+    background: var(--primary-light);
+    border: 1px solid var(--glass-border);
+}
+
+.card-img-holder {
+    width: 100%;
+    height: 60%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.card-img-holder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay-grad {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, var(--primary-light), transparent);
+}
+
+.card-front .card-icon {
+    z-index: 10;
+    font-size: 3rem;
+    color: var(--accent-color);
+    margin-top: 100px;
+    /* Spacer from top to center icon roughly */
+    margin-bottom: 20px;
+    background: rgba(13, 26, 64, 0.8);
     width: 80px;
     height: 80px;
-  }
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--accent-color);
 }
-body.dark-mode,
-body.dark-mode h1,
-body.dark-mode h2,
-body.dark-mode h3,
-body.dark-mode p,
-body.dark-mode .college-info,
-body.dark-mode .header-text h1,
-body.dark-mode .header-text,
-body.dark-mode .category-title {
-  color: #fff;
+
+.card-front h3 {
+    z-index: 10;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* Back Side */
+.card-back {
+    background: linear-gradient(135deg, var(--accent-color), #d4bb38);
+    color: var(--primary-color);
+    transform: rotateY(180deg);
+    padding: 20px;
+}
+
+.card-back h3 {
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+    font-weight: 800;
+}
+
+.card-back p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+}
+
+.btn-sm.btn-light {
+    background: var(--primary-color);
+    color: var(--accent-color);
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.btn-sm.btn-light:hover {
+    transform: scale(1.05);
+    background: #fff;
+}
+
+/* Footer */
+.main-footer {
+    background: #050a19;
+    padding: 50px 0 20px;
+    margin-top: 50px;
+    border-top: 5px solid var(--accent-color);
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-logo img {
+    width: 80px;
+    margin-bottom: 10px;
+    filter: grayscale(100%) brightness(200%);
+    /* Make it whiteish */
+}
+
+.footer-social {
+    margin: 30px 0;
+}
+
+.footer-social a {
+    color: var(--text-light);
+    font-size: 1.2rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: var(--accent-color);
+}
+
+.designer-credit {
+    font-size: 0.8rem;
+    opacity: 0.6;
+    margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .main-title {
+        font-size: 3rem;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-text {
+        text-align: center;
+        order: 2;
+    }
+
+    .hero-visual {
+        order: 1;
+        margin-bottom: 30px;
+    }
+
+    .logo-3d-wrapper {
+        margin: 0 auto;
+        width: 300px;
+        height: 300px;
+    }
+
+    .hero-cta {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn-outline {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    /* Simplified mobile handling */
+    .feature-card {
+        margin-bottom: 20px;
+    }
+
+    .main-title {
+        font-size: 2.2rem;
+    }
 }
