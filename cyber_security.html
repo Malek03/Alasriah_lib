@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأمن السيبراني - الكلية العصرية</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Stars Background Animation -->
+    <div class="stars-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="nav-brand">
+                <a href="index.html" style="color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-book-reader"></i>
+                    <span>المكتبة الرقمية</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="index.html#departments">التخصصات</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="hero-section" style="min-height: 50vh; background-image: linear-gradient(rgba(13, 26, 64, 0.9), rgba(13, 26, 64, 0.8)), url('./images/CS.png');">
+        <div class="container hero-container" style="grid-template-columns: 1fr; text-align: center; padding-top: 100px;">
+            <div class="hero-text" style="text-align: center; margin: 0 auto;">
+                <h1 class="main-title">الأمن السيبراني <div style="font-size: 1.5rem; color: var(--accent-color); margin-top: 10px;">Cyber Security</div></h1>
+                <p class="hero-subtitle">تخصص يهتم بحماية الأنظمة والشبكات والبرامج من الهجمات الرقمية.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sub-Categories Cards -->
+    <section class="departments-section">
+        <div class="container">
+            <div class="grid-cards">
+                
+                <!-- Books -->
+                <div class="card-3d" onclick="toggleSection('books-list')" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-book"></i></div>
+                            <h3>كتب ومراجع</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>كتب ومراجع</h3>
+                            <p>أحدث الكتب والمراجع المتخصصة في مجال الأمن السيبراني.</p>
+                            <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Courses -->
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-video"></i></div>
+                            <h3>كورسات</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>كورسات</h3>
+                            <p>سلسلة من الدروس التعليمية المرئية والمسموعة.</p>
+                            <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Schedules -->
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-calendar-alt"></i></div>
+                            <h3>جداول المحاضرات</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>جداول المحاضرات</h3>
+                            <p>المواعيد الأسبوعية للمحاضرات النظرية والعملية.</p>
+                            <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team -->
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <h3>فريق التدريس</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>فريق التدريس</h3>
+                            <p>نخبة من الأكاديميين والخبراء في مجال أمن المعلومات.</p>
+                            <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Books Panel (Hidden by default) -->
+            <div id="books-list" class="books-panel hidden">
+                <div class="panel-header">
+                    <h3><i class="fas fa-shield-alt"></i> كتب الأمن السيبراني</h3>
+                    <button class="close-btn" onclick="toggleSection('books-list')"><i class="fas fa-times"></i></button>
+                </div>
+                <!-- Copied from existing data -->
+                <div class="books-grid">
+                    <a href="Books/Noor-Book.com  أساسيات استراتيجية الأمن السيبراني القوية.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> أساسيات الأمن السيبراني</a>
+                    <a href="Books/The_Art_of_Mac_Malware_The_Guide_to_Analyzing_Malicious_Software.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Malware Analysis Guide</a>
+                    <a href="Books/Iman_Elhamd_Full_Book.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Security Basics</a>
+                    <a href="Books/CEH v11 - Module 1.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 1</a>
+                    <a href="Books/CEH v11 - Module 2.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 2</a>
+                    <a href="Books/CEH v11 - Module 3.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 3</a>
+                    <a href="Books/CEH v11 - Module 4.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 4</a>
+                    <a href="Books/CEH v11 - Module 5.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> CEH v11 - Mod 5</a>
+                    <a href="Books/Linux Notes For Professionals.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Linux Notes</a>
+                    <a href="Books/Linux_fundamentals_4.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Linux Fundamentals</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="./images/logo.png" alt="Footer Logo">
+                <h3>الكلية العصرية</h3>
+            </div>
+            <div class="footer-copy">
+                <p>جميع الحقوق محفوظة &copy; 2026 الكلية العصرية للعلوم الطبية والتقنية - إب</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 50 });
+
+        function toggleSection(id) {
+            const el = document.getElementById(id);
+            if (el.classList.contains('hidden')) {
+                el.classList.remove('hidden');
+                el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else {
+                el.classList.add('hidden');
+            }
+        }
+        
+        // 3D Tilt
+        const cards = document.querySelectorAll('.card-3d');
+        cards.forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--x', `${x}px`);
+                card.style.setProperty('--y', `${y}px`);
+                
+                // Also rotate inner content for effect if needed
+                const inner = card.querySelector('.card-inner');
+                // inner.style.transform = ... (css handles hover flip, we keep it simple)
+            });
+        });
+    </script>
+</body>
+</html>

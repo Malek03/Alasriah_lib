@@ -331,8 +331,35 @@ body {
 
 .grid-cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Responsive Grid & Card Adjustments */
+@media (max-width: 1200px) {
+    .grid-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 0 10px;
+    }
+
+    .card-3d {
+        height: 340px;
+        /* Compact height for mobile */
+    }
+
+    .card-front .card-icon {
+        margin-top: 90px;
+        width: 55px;
+        height: 55px;
+        font-size: 1.5rem;
+    }
 }
 
 /* Flip 3D Card */
@@ -404,19 +431,20 @@ body {
 
 .card-front .card-icon {
     z-index: 10;
-    font-size: 3rem;
+    font-size: 1.8rem;
     color: var(--accent-color);
-    margin-top: 100px;
-    /* Spacer from top to center icon roughly */
-    margin-bottom: 20px;
-    background: rgba(13, 26, 64, 0.8);
-    width: 80px;
-    height: 80px;
+    margin-top: 130px;
+    /* Adjusted to center vertically in the remaining space or overlap nicely */
+    margin-bottom: 15px;
+    background: rgba(13, 26, 64, 0.9);
+    width: 65px;
+    height: 65px;
     border-radius: 50%;
     display: flex;
     justify-content: center;
     align-items: center;
     border: 2px solid var(--accent-color);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
 }
 
 .card-front h3 {
@@ -445,13 +473,17 @@ body {
 }
 
 .btn-sm.btn-light {
+    display: inline-block;
     background: var(--primary-color);
     color: var(--accent-color);
     padding: 10px 25px;
+    border: none;
     border-radius: 25px;
     text-decoration: none;
     font-weight: bold;
+    font-size: 0.9rem;
     transition: transform 0.2s;
+    cursor: pointer;
 }
 
 .btn-sm.btn-light:hover {
@@ -500,6 +532,94 @@ body {
     font-size: 0.8rem;
     opacity: 0.6;
     margin-top: 10px;
+}
+
+/* Book Panels */
+.books-panel {
+    background: rgba(13, 26, 64, 0.95);
+    border: 1px solid var(--accent-color);
+    border-radius: 15px;
+    padding: 30px;
+    margin-top: 30px;
+    animation: slideDown 0.5s ease;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+}
+
+.panel-header h3 {
+    color: var(--accent-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.close-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-light);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-btn:hover {
+    color: var(--accent-color);
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 15px;
+}
+
+.book-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+}
+
+.book-card:hover {
+    background: rgba(191, 168, 40, 0.1);
+    color: var(--accent-glow);
+    transform: translateX(-5px);
+    border-color: var(--accent-color);
+}
+
+.book-card i {
+    font-size: 1.2rem;
+    color: #ff5252;
+    /* PDF icon color */
 }
 
 /* Responsive */
@@ -551,5 +671,10 @@ body {
 
     .main-title {
         font-size: 2.2rem;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
     }
 }

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الجرافكس - الكلية العصرية</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars-bg"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="nav-brand">
+                <a href="index.html" style="color: inherit; text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-book-reader"></i>
+                    <span>المكتبة الرقمية</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="index.html#departments">التخصصات</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero-section" style="min-height: 50vh; background-image: linear-gradient(rgba(13, 26, 64, 0.9), rgba(13, 26, 64, 0.8)), url('./images/Gr.png');">
+        <div class="container hero-container" style="grid-template-columns: 1fr; text-align: center; padding-top: 100px;">
+            <div class="hero-text" style="text-align: center; margin: 0 auto;">
+                <h1 class="main-title">الجرافكس والوسائط <div style="font-size: 1.5rem; color: var(--accent-color); margin-top: 10px;">Graphics & Multimedia</div></h1>
+                <p class="hero-subtitle">فن الاتصال البصري، التصميم الإبداعي، وإنتاج الوسائط المتعددة.</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="departments-section">
+        <div class="container">
+            <div class="grid-cards">
+                
+                <div class="card-3d" onclick="toggleSection('books-list')" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-book"></i></div>
+                            <h3>كتب ومراجع</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>كتب ومراجع</h3>
+                            <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-video"></i></div>
+                            <h3>كورسات</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>كورسات</h3>
+                            <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-calendar-alt"></i></div>
+                            <h3>جداول المحاضرات</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>جداول المحاضرات</h3>
+                            <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-3d" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-inner">
+                        <div class="card-front">
+                            <div class="card-icon" style="margin-top: 60px;"><i class="fas fa-chalkboard-teacher"></i></div>
+                            <h3>فريق التدريس</h3>
+                        </div>
+                        <div class="card-back">
+                            <h3>فريق التدريس</h3>
+                            <button class="btn-sm btn-light">عرض</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="books-list" class="books-panel hidden">
+                <div class="panel-header">
+                    <h3><i class="fas fa-paint-brush"></i> كتب الجرافكس</h3>
+                    <button class="close-btn" onclick="toggleSection('books-list')"><i class="fas fa-times"></i></button>
+                </div>
+                <div class="books-grid">
+                    <a href="Books/Noor-Book.com  تعلم الكرافيك ديزاين من الصفر إلى الإحتراف.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> تعلم الجرافيك ديزاين</a>
+                    <a href="Books/بريف لتصميم الشعارات.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> تصميم الشعارات</a>
+                    <a href="Books/كتاب أسرار التصميم الجرافيكي   الإصدار الأول .pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Graphic Design Secrets</a>
+                    <a href="Books/التصميم الرقمي.pdf" target="_blank" class="book-card"><i class="far fa-file-pdf"></i> Digital Design</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <img src="./images/logo.png" alt="Footer Logo">
+                <h3>الكلية العصرية</h3>
+            </div>
+            <div class="footer-copy">
+                <p>جميع الحقوق محفوظة &copy; 2026 الكلية العصرية للعلوم الطبية والتقنية - إب</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true, offset: 50 });
+        function toggleSection(id) {
+            const el = document.getElementById(id);
+            if (el.classList.contains('hidden')) {
+                el.classList.remove('hidden');
+                el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else { el.classList.add('hidden'); }
+        }
+    </script>
+</body>
+</html>
